@@ -29,5 +29,3 @@ Java にバインディングされた OpenCV は、Java Native Interface（JNI�
 1. [モルフォロジー演算 :material-arrow-right:](./morphology.md)
 
 1. [セグメンテーション :material-arrow-right:](./segmentation.md)
-
-1. [応用 :material-arrow-right:](./advanced.md)

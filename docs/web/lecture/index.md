@@ -9,13 +9,13 @@
 - [3. アニメーション](3.md)
 - [4. 物理シミュレーションの基礎](4.md)
 - [5. さまざまな物理シミュレーション](5.md)
-- [6. インタフェース](6.md)
+- [6. ユーザインタフェース](6.md)
 - [7. マウス操作とキー操作](7.md)
 - [8. 3D グラフィクス](8.md)
 - [9. ライブラリの活用](9.md)
 
 以下は、Web に関する入門資料です。
 
-- [HTML 入門](../html-basics/)
-- [CSS 入門](../css-basics/)
-- [JavaScript 入門](../javascript-basics/)
+- [HTML 入門](../html-basics/index.md)
+- [CSS 入門](../css-basics/index.md)
+- [JavaScript 入門](../javascript-basics/index.md)

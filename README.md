@@ -45,7 +45,7 @@ git pull
 ### ローカルで編集
 1. リポジトリをクローン
 ```bash
-git clone https://github.com/kano-lab/kanolab-docs.git
+git clone https://github.com/kanotown/kanolab-docs.git
 cd kanolab-docs
 ```
 

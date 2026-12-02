@@ -21,7 +21,7 @@ Imgproc.cvtColor(color, gray, Imgproc.COLOR_BGR2GRAY);
 Imgcodecs.imwrite("grayscale.png", gray);
 ```
 
-`Improc.cvtColor` メソッドによって、さまざまな色空間の変換を実行することができます。
+`Imgproc.cvtColor` メソッドによって、さまざまな色空間の変換を実行することができます。
 
 また、はじめから特定の色空間で画像を読み込ませたい場合は、`imread` の第 2 引数に色空間のフラグを指定します。例えば、グレースケール画像として読み込ませる場合は、以下のように書きます。
 

@@ -20,11 +20,11 @@ VisionLib を使うには、まず [公式サイト](https://visionlib.com/) で
 
 ## Unity プロジェクトの作成
 
-空の 3D (Bulit-in Render Pipeline) プロジェクトを作成します。今回は名前を `VisionLibTest` としておきます。
+空の 3D (Built-in Render Pipeline) プロジェクトを作成します。今回は名前を `VisionLibTest` としておきます。
 
 ## VisionLib パッケージのインポート
 
-`VisionLib.SDK-Unity-3.2.1.zip` を解凍後、中にある `VisionLib.SDK-Unity-3.2.1.tgz` ファイルを Unity のパッケージマネージャを用いてインポートします。このとき、`VisionLib.SDK-Unity-3.2.1.tgz` は Unity プロジェクトの `Packeges` フォルダに配置し、相対パスでバージョン管理することが推奨されています。
+`VisionLib.SDK-Unity-3.2.1.zip` を解凍後、中にある `VisionLib.SDK-Unity-3.2.1.tgz` ファイルを Unity のパッケージマネージャを用いてインポートします。このとき、`VisionLib.SDK-Unity-3.2.1.tgz` は Unity プロジェクトの `Packages` フォルダに配置し、相対パスでバージョン管理することが推奨されています。
 
 パッケージマネージャは、メニューバーの `[Window] -> [Package Manager]` から開くことができます。左上の `[＋] -> [Add package from tarball...]` を押し、先ほどの `tgz` ファイルを選択することで、インポートが始まります。
 
@@ -44,7 +44,7 @@ VisionLib を使うには、まず [公式サイト](https://visionlib.com/) で
 
 ライセンスファイル `license.xml` は、プロジェクトのルートディレクトリや `Assets` フォルダに配置しておきます。そして、`VLTracking` オブジェクト内の `[VLTrackingConfiguration] -> [License File]` にアタッチすることで、設定が完了します。
 
-モデルトラッキングのサンプルシーンを使ってテストしてみましょう。`[Assets] -> [VisionLib Examples] -> [ModelTracking] -> [SimpleModelTracking] -> [SimpleModeTracking(.unity)]` を選択します。
+モデルトラッキングのサンプルシーンを使ってテストしてみましょう。`[Assets] -> [VisionLib Examples] -> [ModelTracking] -> [SimpleModelTracking] -> [SimpleModelTracking(.unity)]` を選択します。
 
 ![alt text](image-3.png)
 

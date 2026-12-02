@@ -7,12 +7,13 @@ Java で OpenCV を使用するには、まず OpenCV の Java ライブラリ�
 OpenCV の公式ウェブサイト（[https://opencv.org/releases/](https://opencv.org/releases/)）から OpenCV の最新バージョンをダウンロードします。
 ダウンロードしたファイルを解凍し、`opencv/build/java` ディレクトリを見つけます。
 このディレクトリに含まれている opencv-XXX.jar をプロジェクトのクラスパスに追加します。
-NetBeans を使っている場合、プロジェクトウィンドウの `Libralies` を右クリック →
+NetBeans を使っている場合、プロジェクトウィンドウの `Libraries` を右クリック →
 `Add JAR/Folder...` から、JAR ファイルを追加することができます。
 
 ![Add Jar](img/jar.png)
 
-また、同じ`opencv/build/java` ディレクトリにある libopencv_javaXXX.so（Linux）、opencv_javaXXX.dll（Windows）、または libopencv_javaXXX.dylib（Mac）などのライブラリファイルをシステムのパスに追加します。
+また、ネイティブライブラリ（Windows の場合は `opencv/build/java/x64` フォルダにある opencv_javaXXX.dll）をシステムのパスに追加します。
+なお、公式サイトで配布されているビルド済みのネイティブライブラリは Windows 用のみです。macOS や Linux では、Java バインディングを有効にして OpenCV を自分でビルドする（libopencv_javaXXX.so / libopencv_javaXXX.dylib が生成されます）か、パッケージとして配布されているものを利用してください。
 パスを追加しなくても、以下のようにプロジェクトと同じディレクトリにファイルを置くことで、利用することもできます。
 
 ![Add dll](img/dll.png)

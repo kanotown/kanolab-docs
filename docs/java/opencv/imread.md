@@ -184,7 +184,7 @@ type の例を以下に幾つか示します。
 
 ```java
 float[] imgData = new float[dataWidth * dataHeight];
-rotated.get(0, 0, imgData);
+mat.get(0, 0, imgData);
 ```
 
 ### BufferedImage から Mat への変換
@@ -207,7 +207,7 @@ public Mat bufferedImageToMat(BufferedImage bi) {
 
 ```java
 Mat mat = Imgcodecs.imread("KanoHead.png");
-BufferedImage bi = HighGui.toBufferedImage(mat);
+BufferedImage bi = (BufferedImage) HighGui.toBufferedImage(mat);
 ```
 
 ## まとめ

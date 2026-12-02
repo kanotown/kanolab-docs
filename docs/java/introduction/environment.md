@@ -1,5 +1,5 @@
 Java で画像処理を行うための開発環境を構築しましょう。
-本資料ページでは、Java の統合開発環境に、Java 提供元である Oracle 公式の NetBeans を用います。
+本資料ページでは、Java の統合開発環境に、Apache Software Foundation が開発する Apache NetBeans を用います。
 NetBeans は、優れた GUI デザイナを標準で搭載し、簡単にアプリケーションの UI を設計することができる特徴を持ちます。
 
 ## 1. JDK (Java SE Development Kit) のインストール
@@ -86,7 +86,7 @@ NetBeans のメニューバーから、[Tools] :material-arrow-right: [Plugins] 
 
 ![alt text](image-9.png)
 
-タブを [Donloaded] に切り替え、[Add Plugins...] ボタンを押し、先ほどダウンロードした nbm ファイルを読み込ませます。チェックを入れて [Install] ボタンを押すと、インストールがはじまります。
+タブを [Downloaded] に切り替え、[Add Plugins...] ボタンを押し、先ほどダウンロードした nbm ファイルを読み込ませます。チェックを入れて [Install] ボタンを押すと、インストールがはじまります。
 
 ![alt text](image-10.png)
 

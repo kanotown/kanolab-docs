@@ -8,7 +8,7 @@
 
 ## モデルの変更
 
-SimpleModelTracking の MiniCar モデルを、歯列模型などの別のモデルに変更する方法を説明します。VisionLib の v2 系と v3 系では手順が大きくことなる点に注意してください。以下は v3.2.1 の手順となります。
+SimpleModelTracking の MiniCar モデルを、歯列模型などの別のモデルに変更する方法を説明します。VisionLib の v2 系と v3 系では手順が大きく異なる点に注意してください。以下は v3.2.1 の手順となります。
 
 1. `.obj` や `.stl` などの 3D モデルデータを `Assets` 内に読み込ませておく。
 2. `Hierarchy` の `[SceneContent] -> [VLTrackingAnchor] -> [VLMiniCar]` を無効にする。
@@ -16,7 +16,7 @@ SimpleModelTracking の MiniCar モデルを、歯列模型などの別のモデ
    ![alt text](image-6.png)
 4. `[VLTrackingAnchor]` のインスペクタ上に `No TrackingMesh components found in the subtree` という警告が出るので、横にある `[Fix]`ボタンを押してトラッキング用のメッシュを追加する。
    ![alt text](image-7.png)
-5. 3D モデルのスケールがおかしい場合は、`[TrackingAnchor] -> Tracking Geometory` で単位を変更するか、モデル自体のスケールを変更することで対応する。
+5. 3D モデルのスケールがおかしい場合は、`[TrackingAnchor] -> Tracking Geometry` で単位を変更するか、モデル自体のスケールを変更することで対応する。
    ![alt text](image-8.png)
 
 以上のようにすることで、自分で用意した 3D モデルのトラッキングが可能になります。

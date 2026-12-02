@@ -61,7 +61,7 @@ System.exit(0);
 ### 収縮（Erosion）
 
 収縮は、画像上のオブジェクト境界を縮小します。
-構造化要素を用いて画像上を走査し、要素とオブジェクトに完全に収まる場合のみ、その領域にオブジェクトが存在するとみなされます。
+構造化要素を用いて画像上を走査し、要素がオブジェクトに完全に収まる場合のみ、その領域にオブジェクトが存在するとみなされます。
 収縮は `Imgproc.erode` メソッドによって適用できます。
 第 1 引数には入力画像、第 2 引数には出力画像、第 3 引数には構造化要素を指定します。
 以下は収縮処理のコード例です。
@@ -100,11 +100,11 @@ System.exit(0);
 第 1 引数には入力画像、第 2 引数には出力画像、第 3 引数には演算のフラグ、第 4 引数には構造化要素を指定します。演算のフラグには、以下が用意されています。
 
 - `Imgproc.MORPH_OPEN`: オープニング
-- `Imgproc.MORPH_CLOSE `: クロージング
+- `Imgproc.MORPH_CLOSE`: クロージング
 - `Imgproc.MORPH_GRADIENT`: モルフォロジー勾配
 - `Imgproc.MORPH_TOPHAT`: トップハット
-- `Imgproc.MORPH_BLACKHAT `: ブラックハット
-- `Imgproc.MORPH_HITMISS `: Hit-or-Miss 変換
+- `Imgproc.MORPH_BLACKHAT`: ブラックハット
+- `Imgproc.MORPH_HITMISS`: Hit-or-Miss 変換
 
 ### オープニング（Opening）
 

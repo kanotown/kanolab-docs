@@ -4,8 +4,8 @@ VS Code で作成したプログラムを GitHub にアップロードしてバ�
 
 ## GitHub で新しいリポジトリを作成
 
-1. GitHub で新しいリポジトリを作成
-2. GitHub のアカウントにログイン
+1. GitHub のアカウントにログイン
+2. GitHub で新しいリポジトリを作成（以下 3〜6 の手順）
 3. 右上のプロフィール画像をクリックし、[Your repositories] を選択
 4. [New] ボタンをクリックして新しいリポジトリを作成
 5. リポジトリ名を入力し、公開 (Public) または非公開 (Private) を選択
@@ -40,7 +40,8 @@ git remote add origin <リポジトリのURL>
 ```
 git add .
 git commit -m "Initial commit"
-git push -u origin master
+git branch -M main
+git push -u origin main
 ```
 
 <br>

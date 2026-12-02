@@ -33,7 +33,7 @@ Red: 132.0
 
 !!! note
 
-    グレースケール変換などの操作によって [`Mat`](https://docs.opencv.org/4.x/javadoc/org/opencv/core/Mat.html) がグレースケース化されている場合は、`get` メソッドで取得できるのはグレースケール値（`pixelValue[0]`）のみとなります。
+    グレースケール変換などの操作によって [`Mat`](https://docs.opencv.org/4.x/javadoc/org/opencv/core/Mat.html) がグレースケール化されている場合は、`get` メソッドで取得できるのはグレースケール値（`pixelValue[0]`）のみとなります。
 
 ### 画素値の変更
 
@@ -50,7 +50,7 @@ Mat image = Imgcodecs.imread("KanoHead.png");
 double[] newPixelValue = {0, 0, 255};
 for (int y = 230; y < 280; y++) {
     for (int x = 230; x < 280; x++) {
-        image.put(x, y, newPixelValue);
+        image.put(y, x, newPixelValue);
     }
 }
 

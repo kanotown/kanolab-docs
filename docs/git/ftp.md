@@ -1,7 +1,7 @@
 # FTP で自動アップロード
 
 GitHub の更新を検知して、FTP により自動的にサーバに変更データをデプロイする手順のメモ（[FTP-Deploy-Action](https://github.com/SamKirkland/FTP-Deploy-Action) を利用）。
-なお、このサイト自体は現在 `mkdocs gh-deploy` により GitHub Pages へデプロイしており、このページは FTP でホスティングしているサイト向けのメモです。
+なお、このサイト自体は Zensical でビルドして GitHub Pages へデプロイしており、このページは FTP でホスティングしているサイト向けのメモです。
 
 ## deploy.yml の作成
 
@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 🚚 Get latest code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 🐍 Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.x"
 
@@ -29,7 +29,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 🏗️ Build site
-        run: mkdocs build
+        run: zensical build
 
       - name: 📂 Sync files
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5

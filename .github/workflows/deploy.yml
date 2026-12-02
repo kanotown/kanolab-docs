@@ -1,4 +1,4 @@
-name: Deploy MkDocs
+name: Deploy
 
 on:
   push:
@@ -6,9 +6,15 @@ on:
       - main
     paths:
       - "docs/**"
-      - "mkdocs.yml"
+      - "zensical.toml"
       - "requirements.txt"
+      - ".github/workflows/deploy.yml"
   workflow_dispatch:
+
+# 公開が同時に走って gh-pages ブランチの更新がぶつからないようにする
+concurrency:
+  group: deploy
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -17,12 +23,13 @@ jobs:
       contents: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
+          # 各ページの作成日・更新日を git の履歴から出すので、履歴をすべて取得する
           fetch-depth: 0
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.x"
           cache: pip
@@ -30,7 +37,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Build site
+        run: zensical build
+
+      # site/ の内容で gh-pages ブランチを置き換えて公開する（GitHub Pages はこのブランチを配信している）
       - name: Deploy to GitHub Pages
-        env:
-          MKDOCS_GIT_COMMITTERS_APIKEY: ${{ secrets.GITHUB_TOKEN }}
-        run: mkdocs gh-deploy --force
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ghp-import --no-jekyll --push --force --branch gh-pages \
+            --message "Deploy ${GITHUB_SHA::7}" site

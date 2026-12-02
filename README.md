@@ -11,7 +11,8 @@
 ## 構成
 ```
 kanolab-docs/
-├── docs/              # ドキュメントファイル
+├── docs/              # ドキュメントファイル（Markdown）
+├── zensical.toml      # サイトの設定（ナビゲーションなど）
 ├── .github/           # GitHub Actions設定
 │   └── workflows/     # ワークフロー定義
 └── README.md          # このファイル
@@ -23,7 +24,7 @@ kanolab-docs/
 `main` ブランチに push すると、GitHub Actions が自動的にビルドを実行し、GitHub Pages 経由で [docs.kano-lab.com](https://docs.kano-lab.com) に公開されます。
 **ユーザーがローカルでビルドする必要はありません。**
 
-SSG: [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
+SSG: [Zensical](https://zensical.org/)
 
 ### デプロイフロー
 1. `docs/` 以下のMarkdownファイルを編集
@@ -34,7 +35,7 @@ SSG: [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
 `docs/` 以下のMarkdownファイルを編集し、`main` ブランチに push するだけです。
 
 ### クラウド上で編集
-[coder.kano-lab.com](https://coder.kano-lab.com) にアクセスし、MkDocs テンプレートのワークスペースを使うことで、ブラウザ上で編集できます。
+[coder.kano-lab.com](https://coder.kano-lab.com) にアクセスし、ワークスペースを使うことで、ブラウザ上で編集できます。ワークスペースに Zensical が入っていない場合は、`pip install -r requirements.txt` を実行してください。
 アクセスには研究室メンバー向けのトークンが必要です（別途案内）。
 
 編集前に最新の状態を取得してください。
@@ -54,9 +55,9 @@ cd kanolab-docs
 pip install -r requirements.txt
 ```
 
-3. ローカルサーバーの起動
+3. ローカルサーバーの起動（http://localhost:8000 でプレビューできます）
 ```bash
-mkdocs serve
+zensical serve
 ```
 
 

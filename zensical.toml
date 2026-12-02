@@ -1,0 +1,230 @@
+# Kano Lab Docs の設定ファイル（Zensical）
+# https://zensical.org/docs/
+
+[project]
+site_name = "Kano Lab Docs"
+site_url = "https://docs.kano-lab.com/"
+site_description = "茨城大学 加納研究室の技術資料・講義資料"
+
+repo_url = "https://github.com/kanotown/kanolab-docs"
+repo_name = "Kano Lab Docs"
+edit_uri = "edit/main/docs/"
+
+# 演習用データ（lecture/aids/datasets.md からリンク）はナビに載せない
+not_in_nav = """
+/lecture/aids/data/
+"""
+
+copyright = """
+&copy; 2023-2026 Kano Lab Docs<br>
+関連サイト：
+<a href="https://java.kano.ac/">Java</a> ·
+<a href="https://c.kano.ac/">C 言語</a> ·
+<a href="https://ml.kano.ac/">機械学習</a> ·
+<a href="https://ct.kano.ac/ja/">CT Lab</a> ·
+<a href="https://et.kano-lab.com/">教育工学</a> ·
+<a href="https://kano-lab.com/">加納研究室</a>
+"""
+
+extra_css = [
+  "css/extra.css",
+]
+
+extra_javascript = [
+  "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js",
+]
+
+nav = [
+  { "HOME" = [
+    { "本サイトについて" = "index.md" },
+  ] },
+  { "Web" = [
+    "web/index.md",
+    { "教育システムデザイン" = [
+      "web/lecture/index.md",
+      { "1. HTML の基礎と JavaScript" = "web/lecture/1.md" },
+      { "2. グラフィクス" = "web/lecture/2.md" },
+      { "3. アニメーション" = "web/lecture/3.md" },
+      { "4. 物理シミュレーションの基礎" = "web/lecture/4.md" },
+      { "5. さまざまな物理シミュレーション" = "web/lecture/5.md" },
+      { "6. ユーザインタフェース" = "web/lecture/6.md" },
+      { "7. マウス操作とキー操作" = "web/lecture/7.md" },
+      { "8. 3D グラフィクス" = "web/lecture/8.md" },
+      { "9. ライブラリの活用" = "web/lecture/9.md" },
+    ] },
+    { "HTML 入門" = [
+      "web/html-basics/index.md",
+      { "1. HTML とは" = "web/html-basics/1.md" },
+      { "2. HTMLの基本構造" = "web/html-basics/2.md" },
+      { "3. タグと要素の基本" = "web/html-basics/3.md" },
+      { "4. テキストのフォーマット" = "web/html-basics/4.md" },
+      { "5. リンクの作成" = "web/html-basics/5.md" },
+      { "6. 画像の挿入" = "web/html-basics/6.md" },
+      { "7. リストの作成" = "web/html-basics/7.md" },
+      { "8. テーブルの作成" = "web/html-basics/8.md" },
+      { "9. フォームの作成" = "web/html-basics/9.md" },
+      { "10. HTML のセマンティクス" = "web/html-basics/10.md" },
+      { "11. HTML のベストプラクティス" = "web/html-basics/11.md" },
+      { "12. HTML の検証とデバッグ" = "web/html-basics/12.md" },
+    ] },
+    { "CSS 入門" = [
+      "web/css-basics/index.md",
+      { "1. CSS の基本概念" = "web/css-basics/1.md" },
+      { "2. セレクタとプロパティ" = "web/css-basics/2.md" },
+      { "3. テキストのスタイリング" = "web/css-basics/3.md" },
+      { "4. ボックスモデル" = "web/css-basics/4.md" },
+      { "5. レイアウトの基本" = "web/css-basics/5.md" },
+      { "6. 色と背景" = "web/css-basics/6.md" },
+      { "7. フォントとタイポグラフィ" = "web/css-basics/7.md" },
+      { "8. リストとテーブルのスタイリング" = "web/css-basics/8.md" },
+      { "9. レスポンシブデザイン" = "web/css-basics/9.md" },
+      { "10. アニメーションとトランジション" = "web/css-basics/10.md" },
+      { "11. CSS フレームワークの紹介" = "web/css-basics/11.md" },
+    ] },
+    { "JavaScript 入門" = [
+      "web/javascript-basics/index.md",
+      { "1. JavaScript の概要" = "web/javascript-basics/1.md" },
+      { "2. 基本的な文法" = "web/javascript-basics/2.md" },
+      { "3. 変数とデータ型" = "web/javascript-basics/3.md" },
+      { "4. 演算子と式" = "web/javascript-basics/4.md" },
+      { "5. 制御構文（条件分岐とループ）" = "web/javascript-basics/5.md" },
+      { "6. 関数" = "web/javascript-basics/6.md" },
+      { "7. 配列とオブジェクト" = "web/javascript-basics/7.md" },
+      { "8. DOM 操作" = "web/javascript-basics/8.md" },
+      { "9. イベントハンドリング" = "web/javascript-basics/9.md" },
+      { "10. 非同期処理（コールバック、プロミス、async/await）" = "web/javascript-basics/10.md" },
+      { "11. エラーハンドリング" = "web/javascript-basics/11.md" },
+      { "12. モジュールとスコープ" = "web/javascript-basics/12.md" },
+      { "13. デバッグとテスト" = "web/javascript-basics/13.md" },
+      { "14. ブラウザ API の活用" = "web/javascript-basics/14.md" },
+      { "15. JavaScript のベストプラクティス" = "web/javascript-basics/15.md" },
+    ] },
+  ] },
+  { "Java" = [
+    "java/index.md",
+    { "環境構築" = "java/introduction/environment.md" },
+    { "Java 入門" = "java/introduction/grammar.md" },
+    { "GUI 開発" = [
+      "java/gui/index.md",
+      { "NetBeans 基礎" = "java/gui/netbeans.md" },
+    ] },
+    { "OpenCV" = [
+      "java/opencv/index.md",
+      { "インストール" = "java/opencv/introduction.md" },
+      { "画像の表示" = "java/opencv/imread.md" },
+      { "色空間" = "java/opencv/color.md" },
+      { "画素値の操作" = "java/opencv/pixel.md" },
+      { "二値化" = "java/opencv/threshold.md" },
+      { "フィルタ処理" = "java/opencv/filter.md" },
+      { "モルフォロジー演算" = "java/opencv/morphology.md" },
+      { "セグメンテーション" = "java/opencv/segmentation.md" },
+    ] },
+  ] },
+  { "AR" = [
+    "ar/index.md",
+    { "VisionLib" = [
+      "ar/visionlib/index.md",
+      { "VisionLib の導入" = "ar/visionlib/introduction.md" },
+      { "モデルトラッキング" = "ar/visionlib/model.md" },
+    ] },
+  ] },
+  { "CT" = [
+    "ct/index.md",
+    { "True IR" = "ct/trueir.md" },
+  ] },
+  { "Git" = [
+    "git/index.md",
+    { "導入" = "git/introduction.md" },
+    { "Gitea の使い方" = "git/gitea.md" },
+    { "FTP 接続" = "git/ftp.md" },
+  ] },
+  { "Lecture" = [
+    "lecture/index.md",
+    { "AI・DS演習" = [
+      "lecture/aids/index.md",
+      { "第11回" = "lecture/aids/11.md" },
+      { "第12回" = "lecture/aids/12.md" },
+      { "第13回" = "lecture/aids/13.md" },
+      { "データセット" = "lecture/aids/datasets.md" },
+    ] },
+  ] },
+  { "関連サイト" = [
+    "sites/index.md",
+    { "ちくわ君と動かして学ぶ Java" = "https://java.kano.ac/" },
+    { "ちくわ君と動かして学ぶ C 言語" = "https://c.kano.ac/" },
+    { "Python機械学習スタートブック" = "https://ml.kano.ac/" },
+    { "CT Lab" = "https://ct.kano.ac/ja/" },
+    { "教育工学・学習支援システム" = "https://et.kano-lab.com/" },
+  ] },
+]
+
+[project.theme]
+# 表示の言葉に加えて、検索で日本語の文を単語に分ける方法も、この設定で決まる
+language = "ja"
+logo = "img/chipmunk.png"
+favicon = "img/chipmunk.png"
+features = [
+  "navigation.tracking",
+  "navigation.tabs",
+  "navigation.indexes",
+  "navigation.expand",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.top",
+  "navigation.footer",
+  "search.suggest",
+  "search.highlight",
+  "search.share",
+  "content.code.copy",
+  "content.action.edit",
+]
+
+[project.theme.font]
+text = "Noto Sans JP"
+code = "Roboto Mono"
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "brown"
+accent = "brown"
+toggle.icon = "lucide/sun"
+toggle.name = "ダークモードに切り替え"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "black"
+accent = "brown"
+toggle.icon = "lucide/moon"
+toggle.name = "ライトモードに切り替え"
+
+[project.extra]
+generator = false
+
+[project.extra.analytics]
+provider = "google"
+property = "G-32SPYS0ET7"
+
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+line_spans = "__span"
+pygments_lang_class = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+[project.markdown_extensions.tables]
+
+# 各ページの下に作成日と更新日を出す（日付は git の履歴から取る）
+[project.plugins.git-revision-date-localized]
+enable_creation_date = true
+timezone = "Asia/Tokyo"

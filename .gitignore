@@ -1,10 +1,8 @@
-# MkDocs build output
+# ビルド出力
 site/
 
 # Plugin caches
 .cache/
-.cache/plugin/git-committers/
-.cache/mkdocs/
 
 # Python
 __pycache__/
